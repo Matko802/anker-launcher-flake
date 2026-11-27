@@ -8,12 +8,11 @@ WebKitGTK runtime and helpers (`aria2c`, `ludusavi`) work out of the box.
 - AppImage: `AnkerLauncher-0.1.34-x86_64.AppImage`
 - Binary: `anker-launcher` (with `.desktop` launcher + icons)
 - Platform: `x86_64-linux`
-- License: proprietary (unfree)
 
 ## Try it
 
 ```bash
-NIXPKGS_ALLOW_UNFREE=1 nix run github:Matko802/anker-launcher-flake --impure
+nix run github:Matko802/anker-launcher-flake
 ```
 
 ## Use in a NixOS flake
@@ -33,8 +32,6 @@ nixpkgs.overlays = [ inputs.anker-launcher.overlays.default ];
 # install
 environment.systemPackages = [ pkgs.anker-launcher ];
 ```
-
-Requires `nixpkgs.config.allowUnfree = true;` (the launcher is proprietary).
 
 ## Updates
 

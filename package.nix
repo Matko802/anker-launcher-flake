@@ -40,7 +40,6 @@ appimageTools.wrapType2 {
     '';
     homepage = "https://ankergames.net/launcher";
     downloadPage = "https://ankergames.net/launcher";
-    license = licenses.unfree;
     platforms = [ "x86_64-linux" ];
     sourceProvenance = with sourceTypes; [ binaryNativeCode ];
     mainProgram = "anker-launcher";
