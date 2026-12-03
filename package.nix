@@ -1,11 +1,11 @@
 { appimageTools, fetchurl, lib, stdenv }:
 let
   pname = "anker-launcher";
-  version = "0.1.35";
+  version = "0.1.36";
 
   src = fetchurl {
     url = "https://ankergames.net/api/v1/launcher-files/v${version}/AnkerLauncher-${version}-x86_64.AppImage";
-    hash = "sha256-Yi8dBysGXSxmMHLgBytBNMfHP0U8Z8c87thkSZKU+/s=";
+    hash = "sha256-1qEhmau19RE4RmmD14Xmqo1GxIsj4Pq0fDiZ77tLNc4=";
   };
 
   appimageContents = appimageTools.extract { inherit pname version src; };
